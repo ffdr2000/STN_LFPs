@@ -1,0 +1,9 @@
+# compiled NEURON mechanisms (created by nrnivmodl)
+x86_64/
+arm64/
+aarch64/
+# simulation outputs
+simulations/out_*/
+simulations/test_*/
+__pycache__/
+*.pyc
