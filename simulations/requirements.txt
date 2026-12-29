@@ -1,0 +1,9 @@
+# NEURON and LFPy versions used for the paper runs: NEURON 9.0.2, LFPy 2.3.9
+neuron>=8.2
+LFPy>=2.3
+numpy
+scipy
+matplotlib
+# only to rebuild the finite element lead fields (electrode_fem.py):
+# triangle
+# scikit-fem
